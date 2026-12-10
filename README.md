@@ -2,14 +2,14 @@ HackerRank 3rd Semester Portfolio
 Student Details
 Name: Deeksha A
 
-USN/Roll No: B25CS0311
+SRN: R25EQ020
 
-Course: B.Tech Computer Science & Engineering
+Course: B.Tech Information Science & Engineering
 
 Semester: 3rd Semester
 
 HackerRank Profile
-[Paste Your HackerRank Profile Link Here]
+https://www.hackerrank.com/profile/deekshaabhinand1
 
 Project Overview
 This repository contains solutions to five mandatory HackerRank problems required for Portfolio Building Activity 8.
@@ -40,7 +40,7 @@ HackerRank-3rdSem-Portfolio
 ├── Time-Conversion
 └── screenshots
 Screenshots
-Upload:
+
 
 Accepted submissions
 HackerRank profile
